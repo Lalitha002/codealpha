@@ -50,13 +50,7 @@ Hangman-Game/
 
 The program runs in the command line and allows the user to guess letters until the word is completed or attempts are exhausted.
 
-## 👨‍💻 Author
 
-Lalitha
-
-## 🏢 Internship
-
-CodeAlpha Internship – Python Programming
 
 
 # Python Chatbot
@@ -112,13 +106,6 @@ Chatbot/
 
 The chatbot accepts user messages and provides predefined responses based on the entered text.
 
-## 👨‍💻 Author
-
-Lalitha
-
-## 🏢 Internship
-
-CodeAlpha Internship – Python Programming
 
 
 
